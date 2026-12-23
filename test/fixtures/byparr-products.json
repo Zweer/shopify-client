@@ -1,0 +1,52 @@
+{
+ "status": "ok",
+ "message": "Success",
+ "solution": {
+  "url": "https://www.zuiki.it/products.json?limit=2",
+  "status": 200,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
+  "cookies": [
+   {
+    "name": "_shopify_essential",
+    "value": "x",
+    "domain": "www.zuiki.it",
+    "path": "/",
+    "expires": 1829590062.708,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+   },
+   {
+    "name": "_shopify_analytics",
+    "value": "x",
+    "domain": "www.zuiki.it",
+    "path": "/",
+    "expires": 1829590062.708,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+   },
+   {
+    "name": "_shopify_marketing",
+    "value": "x",
+    "domain": "www.zuiki.it",
+    "path": "/",
+    "expires": 1829590062.708,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+   },
+   {
+    "name": "cart_currency",
+    "value": "x",
+    "domain": "www.zuiki.it",
+    "path": "/",
+    "expires": 1799263662.708,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+   }
+  ],
+  "response": "<head><link rel=\"stylesheet\" href=\"resource://content-accessible/plaintext.css\"></head><body><pre>{\"products\": [{\"id\": 10466659402075, \"title\": \"Abito in raso\", \"handle\": \"z6026ab-abito-in-raso\", \"body_html\": \"Abito lungo in raso con scollo morbido e spalline sottili.&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;La modella indossa la taglia IT S&lt;/div&gt;&lt;div&gt;L' altezza della modella è 173 cm&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Composizione: 100%Poliestere&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;\\n&lt;div&gt;&lt;br&gt;&lt;/div&gt;\\n&lt;/div&gt;\", \"published_at\": \"2026-12-23T14:09:56+01:00\", \"created_at\": \"2026-05-05T16:59:22+02:00\", \"updated_at\": \"2026-12-23T20:27:42+01:00\", \"vendor\": \"Zuiki\", \"product_type\": \"Abito\", \"tags\": [\"abitidonnape26\", \"abito\", \"Anno_2026\", \"Categoria_Abbigliamento\", \"Colore_Bianco\", \"Colore_Blue\", \"Colore_Fango\", \"Colore_Moro\", \"Colore_Nero\", \"Composizione_100%Poliestere\", \"ComposizioneL_100%Poliestere\", \"donnape26\", \"Marchio_Zuiki\", \"prezzo scontato\", \"raso\", \"Reparto_pronto\", \"Settore_Donna\", \"Stagione_estate\", \"StagioneAnno_estate-2026\", \"Taglia_L\", \"Taglia_M\", \"Taglia_S\", \"TipoArticolo_Abito\", \"Variante_DRESS\"], \"variants\": [{\"id\": 52919181836635, \"title\": \"Nero / S\", \"option1\": \"Nero\", \"option2\": \"S\", \"option3\": null, \"sku\": \"Z6026AB\", \"requires_shipping\": true, \"taxable\": true, \"featured_image\": null, \"available\": false, \"price\": \"9.95\", \"grams\": 0, \"compare_at_price\": \"19.95\", \"position\": 1, \"product_id\": 10466659402075, \"created_at\": \"2026-05-05T16:59:22+02:00\", \"updated_at\": \"2026-12-23T20:27:42+01:00\"}, {\"id\": 52919181869403, \"title\": \"Nero / M\", \"option1\": \"Nero\", \"option2\": \"M\", \"option3\": null, \"sku\": \"Z6026AB\", \"requires_shipping\": true, \"taxable\": true, \"featured_image\": null, \"available\": false, \"price\": \"9.95\", \"grams\": 0, \"compare_at_price\": \"19.95\", \"position\": 2, \"product_id\": 10466659402075, \"created_at\": \"2026-05-05T16:59:22+02:00\", \"updated_at\": \"2026-12-23T20:27:42+01:00\"}], \"images\": [{\"id\": 72263457669467, \"created_at\": \"2026-05-05T16:59:34+02:00\", \"position\": 1, \"updated_at\": \"2026-05-06T04:35:54+02:00\", \"product_id\": 10466659402075, \"variant_ids\": [52919181836635, 52919181869403, 52919181902171], \"src\": \"https://cdn.shopify.com/s/files/1/0624/0642/6862/files/181239-Abito-in-raso--Abito-in-raso.jpg?v=1778034954\", \"width\": 992, \"height\": 1150}, {\"id\": 72263457800539, \"created_at\": \"2026-05-05T16:59:38+02:00\", \"position\": 2, \"updated_at\": \"2026-05-06T04:35:55+02:00\", \"product_id\": 10466659402075, \"variant_ids\": [], \"src\": \"https://cdn.shopify.com/s/files/1/0624/0642/6862/files/181240-Abito-in-raso--Abito-in-raso.jpg?v=1778034955\", \"width\": 992, \"height\": 1150}], \"options\": [{\"name\": \"Colore\", \"position\": 1, \"values\": [\"Nero\", \"Fango\", \"Moro\", \"Bianco\", \"Blue\"]}, {\"name\": \"Taglia\", \"position\": 2, \"values\": [\"S\", \"M\", \"L\"]}]}]}</pre></body>"
+ }
+}

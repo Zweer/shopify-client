@@ -1,0 +1,195 @@
+{
+ "product": {
+  "id": 10466659402075,
+  "title": "Abito in raso",
+  "body_html": "Abito lungo in raso con scollo morbido e spalline sottili.<div><br></div><div>La modella indossa la taglia IT S</div><div>L' altezza della modella è 173 cm</div><div><br></div><div>Composizione: 100%Poliestere<br><div><br></div>\n<div><br></div>\n</div>",
+  "vendor": "Zuiki",
+  "product_type": "Abito",
+  "created_at": "2026-05-05T16:59:22+02:00",
+  "handle": "z6026ab-abito-in-raso",
+  "updated_at": "2026-12-23T20:28:43+01:00",
+  "published_at": "2026-12-23T14:09:56+01:00",
+  "template_suffix": null,
+  "published_scope": "global",
+  "tags": "abitidonnape26, abito, Anno_2026, Categoria_Abbigliamento, Colore_Bianco, Colore_Blue, Colore_Fango, Colore_Moro, Colore_Nero, Composizione_100%Poliestere, ComposizioneL_100%Poliestere, donnape26, Marchio_Zuiki, prezzo scontato, raso, Reparto_pronto, Settore_Donna, Stagione_estate, StagioneAnno_estate-2026, Taglia_L, Taglia_M, Taglia_S, TipoArticolo_Abito, Variante_DRESS",
+  "variants": [
+   {
+    "id": 52919181836635,
+    "product_id": 10466659402075,
+    "title": "Nero / S",
+    "price": "9.95",
+    "sku": "Z6026AB",
+    "position": 1,
+    "compare_at_price": "19.95",
+    "fulfillment_service": "manual",
+    "inventory_management": "shopify",
+    "option1": "Nero",
+    "option2": "S",
+    "option3": null,
+    "created_at": "2026-05-05T16:59:22+02:00",
+    "updated_at": "2026-12-23T20:28:43+01:00",
+    "taxable": true,
+    "barcode": "1010000747330",
+    "grams": 0,
+    "image_id": 72263457669467,
+    "weight": 0.0,
+    "weight_unit": "kg",
+    "requires_shipping": true,
+    "quantity_rule": {
+     "min": 1,
+     "max": null,
+     "increment": 1
+    },
+    "price_currency": "EUR",
+    "compare_at_price_currency": "EUR",
+    "quantity_price_breaks": []
+   },
+   {
+    "id": 52919181869403,
+    "product_id": 10466659402075,
+    "title": "Nero / M",
+    "price": "9.95",
+    "sku": "Z6026AB",
+    "position": 2,
+    "compare_at_price": "19.95",
+    "fulfillment_service": "manual",
+    "inventory_management": "shopify",
+    "option1": "Nero",
+    "option2": "M",
+    "option3": null,
+    "created_at": "2026-05-05T16:59:22+02:00",
+    "updated_at": "2026-12-23T20:28:43+01:00",
+    "taxable": true,
+    "barcode": "1010000747347",
+    "grams": 0,
+    "image_id": 72263457669467,
+    "weight": 0.0,
+    "weight_unit": "kg",
+    "requires_shipping": true,
+    "quantity_rule": {
+     "min": 1,
+     "max": null,
+     "increment": 1
+    },
+    "price_currency": "EUR",
+    "compare_at_price_currency": "EUR",
+    "quantity_price_breaks": []
+   },
+   {
+    "id": 52919181902171,
+    "product_id": 10466659402075,
+    "title": "Nero / L",
+    "price": "9.95",
+    "sku": "Z6026AB",
+    "position": 3,
+    "compare_at_price": "19.95",
+    "fulfillment_service": "manual",
+    "inventory_management": "shopify",
+    "option1": "Nero",
+    "option2": "L",
+    "option3": null,
+    "created_at": "2026-05-05T16:59:22+02:00",
+    "updated_at": "2026-12-23T20:28:43+01:00",
+    "taxable": true,
+    "barcode": "1010000747354",
+    "grams": 0,
+    "image_id": 72263457669467,
+    "weight": 0.0,
+    "weight_unit": "kg",
+    "requires_shipping": true,
+    "quantity_rule": {
+     "min": 1,
+     "max": null,
+     "increment": 1
+    },
+    "price_currency": "EUR",
+    "compare_at_price_currency": "EUR",
+    "quantity_price_breaks": []
+   }
+  ],
+  "options": [
+   {
+    "id": 13308070003035,
+    "product_id": 10466659402075,
+    "name": "Colore",
+    "position": 1,
+    "values": [
+     "Nero",
+     "Fango",
+     "Moro",
+     "Bianco",
+     "Blue"
+    ]
+   },
+   {
+    "id": 13308070035803,
+    "product_id": 10466659402075,
+    "name": "Taglia",
+    "position": 2,
+    "values": [
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "id": 72263457669467,
+    "product_id": 10466659402075,
+    "position": 1,
+    "created_at": "2026-05-05T16:59:34+02:00",
+    "updated_at": "2026-05-06T04:35:54+02:00",
+    "alt": "Nero",
+    "width": 992,
+    "height": 1150,
+    "src": "https://cdn.shopify.com/s/files/1/0624/0642/6862/files/181239-Abito-in-raso--Abito-in-raso.jpg?v=1778034954",
+    "variant_ids": [
+     52919181836635,
+     52919181869403,
+     52919181902171
+    ]
+   },
+   {
+    "id": 72263457800539,
+    "product_id": 10466659402075,
+    "position": 2,
+    "created_at": "2026-05-05T16:59:38+02:00",
+    "updated_at": "2026-05-06T04:35:55+02:00",
+    "alt": "Nero",
+    "width": 992,
+    "height": 1150,
+    "src": "https://cdn.shopify.com/s/files/1/0624/0642/6862/files/181240-Abito-in-raso--Abito-in-raso.jpg?v=1778034955",
+    "variant_ids": []
+   },
+   {
+    "id": 72263457997147,
+    "product_id": 10466659402075,
+    "position": 3,
+    "created_at": "2026-05-05T16:59:42+02:00",
+    "updated_at": "2026-05-06T04:35:56+02:00",
+    "alt": "Nero",
+    "width": 992,
+    "height": 1150,
+    "src": "https://cdn.shopify.com/s/files/1/0624/0642/6862/files/181241-Abito-in-raso--Abito-in-raso.jpg?v=1778034956",
+    "variant_ids": []
+   }
+  ],
+  "image": {
+   "id": 72263457669467,
+   "product_id": 10466659402075,
+   "position": 1,
+   "created_at": "2026-05-05T16:59:34+02:00",
+   "updated_at": "2026-05-06T04:35:54+02:00",
+   "alt": "Nero",
+   "width": 992,
+   "height": 1150,
+   "src": "https://cdn.shopify.com/s/files/1/0624/0642/6862/files/181239-Abito-in-raso--Abito-in-raso.jpg?v=1778034954",
+   "variant_ids": [
+    52919181836635,
+    52919181869403,
+    52919181902171
+   ]
+  }
+ }
+}
