@@ -42,6 +42,8 @@ const defaultSleep = (ms: number): Promise<void> =>
  *   itself, uses it without a second request. The cookies are then reused for
  *   every later request, so the browser (slow, one at a time) is only needed
  *   when the session is missing or has been rejected.
+ * - On `429` the solver (if any) is tried once per request before backing off,
+ *   since a browser can pass where the plain client is rate-limited.
  * - `429` and `5xx` back off exponentially (`Retry-After` is honored).
  */
 export class HttpClient {
@@ -90,6 +92,7 @@ export class HttpClient {
    */
   async getJson<T>(path: string): Promise<T> {
     const url = `${this.baseUrl}${path}`;
+    let triedSolverOn429 = false;
     for (let attempt = 0; ; attempt += 1) {
       const last = attempt >= this.maxRetries;
       let response: Response | undefined;
@@ -134,6 +137,15 @@ export class HttpClient {
       }
 
       if (response.status === 429) {
+        // The shop may rate-limit the plain client while a real browser still gets
+        // through, with no Cloudflare signal. Try the solver once before backing off.
+        if (this.solver && !triedSolverOn429) {
+          triedSolverOn429 = true;
+          const json = await this.trySolveJson(url);
+          if (json !== undefined) {
+            return json as T;
+          }
+        }
         if (last) {
           throw new RateLimitError(url);
         }
@@ -145,6 +157,16 @@ export class HttpClient {
         continue;
       }
       throw new HttpError(response.status, url);
+    }
+  }
+
+  /** Load `url` through the solver; `undefined` when it fails or does not return JSON. */
+  private async trySolveJson(url: string): Promise<unknown> {
+    try {
+      const solved = await this.solve(url);
+      return solved.status === 200 ? tryExtractJson(solved.body) : undefined;
+    } catch {
+      return undefined;
     }
   }
 

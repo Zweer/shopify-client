@@ -193,6 +193,53 @@ describe('HttpClient.getJson', () => {
     expect(delays).toEqual([100, 30_000]);
   });
 
+  it('uses the solver response on 429 without sleeping', async () => {
+    server.use(http.get(URL_, () => new HttpResponse('local_rate_limited', { status: 429 })));
+    const solver = solverReturning({ body: '<pre>{&quot;products&quot;:[1]}</pre>' });
+    const sleep = vi.fn(noSleep);
+
+    const body = await new HttpClient({ baseUrl: BASE_URL, solver, sleep }).getJson(PATH);
+
+    expect(body).toEqual({ products: [1] });
+    expect(solver.solve).toHaveBeenCalledWith(`${BASE_URL}${PATH}`);
+    expect(sleep).not.toHaveBeenCalled();
+  });
+
+  it('falls back to backoff on 429 when the solver fails, asking it once', async () => {
+    server.use(http.get(URL_, () => new HttpResponse(null, { status: 429 })));
+    const solver: ChallengeSolver & { solve: ReturnType<typeof vi.fn> } = {
+      solve: vi.fn(async () => {
+        throw new ChallengeError('down');
+      }),
+    };
+    const delays: number[] = [];
+
+    await expect(
+      new HttpClient({
+        baseUrl: BASE_URL,
+        solver,
+        maxRetries: 2,
+        retryBackoffMs: 10,
+        sleep: async (ms) => {
+          delays.push(ms);
+        },
+      }).getJson(PATH),
+    ).rejects.toThrow(RateLimitError);
+    expect(solver.solve).toHaveBeenCalledTimes(1);
+    expect(delays).toEqual([10, 20]);
+  });
+
+  it('falls back to backoff on 429 when the solver page is not JSON', async () => {
+    const answers = [new HttpResponse(null, { status: 429 })];
+    server.use(http.get(URL_, () => answers.shift() ?? HttpResponse.json({ ok: true })));
+    const solver = solverReturning({ body: '<html>nope</html>' });
+
+    const body = await new HttpClient({ baseUrl: BASE_URL, solver, sleep: noSleep }).getJson(PATH);
+
+    expect(body).toEqual({ ok: true });
+    expect(solver.solve).toHaveBeenCalledTimes(1);
+  });
+
   it('throws RateLimitError when 429 persists', async () => {
     server.use(http.get(URL_, () => new HttpResponse(null, { status: 429 })));
 
